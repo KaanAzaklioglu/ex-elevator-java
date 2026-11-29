@@ -56,9 +56,16 @@ A score of 85 or more out of 100 is a green. If the carriage never gets near the
 The grade also writes two files under `build/codeblvd/`:
 
 - `score.json`: the table in machine-readable form.
-- `trace.json`: the recorded run of the practice scenario (position, goal, velocity, voltage, current over time). The Codeblvd viewer plays it back.
+- `trace.json`: the recorded run of the practice scenario (position, goal, velocity, voltage, current over time). The Codeblvd viewer plays it back (see "See your run" below).
 
 A line per grade is added to `.codeblvd/history.jsonl` in this project so you can see your own progress. It stays on your computer.
+
+## See your run
+
+1. `./gradlew grade` writes `build/codeblvd/trace.json`.
+2. Get the file. On your own computer it is already in the project folder. In a Codespace, open `build/codeblvd`, right-click `trace.json` in the Explorer and choose Download. If you do not see Download, open the file, copy all its text and use the paste box in step 3.
+3. Open the Codeblvd site, open the Elevator page and choose "Watch a run on the real CAD". Then choose the file or drop it on the page, or open "Paste the file text" and paste it.
+4. The score shown there comes from your file and is not verified. The real score is the one `./gradlew grade` prints and `score.json` holds.
 
 ## Hints
 
