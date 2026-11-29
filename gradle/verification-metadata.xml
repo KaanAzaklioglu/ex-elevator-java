@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="elevator-grader" version="0.1.0">
-         <artifact name="elevator-grader-0.1.0.jar"><sha256 value="7555da6aa4133eb5095f4b4c5106d7aa798b622faea5e41d2e32b7fb48ea4a83"/></artifact>
+      <component group="dev.codeblvd" name="elevator-grader" version="0.2.0">
+         <artifact name="elevator-grader-0.2.0.jar"><sha256 value="3e09e19603989aa28a2cb5a7a7cdfe6cac37ed033ae9992d9633c82b74c8db22"/></artifact>
       </component>
    </components>
 </verification-metadata>
